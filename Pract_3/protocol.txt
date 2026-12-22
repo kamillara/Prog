@@ -1,0 +1,22 @@
+N = 25; вместимость K = 8
+ID | ожидание | факт | статус
+Б-01 | OK | OK | PASS
+Б-02 | OK | OK | PASS
+Б-03 | TYPE | TYPE | PASS
+Б-04 | EMPTY | EMPTY | PASS
+Б-05 | BAD_ITEM | BAD_ITEM | PASS
+Б-06 | BAD_ITEM | BAD_ITEM | PASS
+Б-07 | BAD_ITEM | BAD_ITEM | PASS
+Б-08 | OVERLOAD | OVERLOAD | PASS
+Б-09 | OVERLOAD | OVERLOAD | PASS
+Б-10 | OK | OK | PASS
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
